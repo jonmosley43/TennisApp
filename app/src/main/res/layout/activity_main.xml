@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button1"
+        style="@style/Style"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:text="Player 1" />
+
+    <Button
+        android:id="@+id/button2"
+        style="@style/Style"
+        android:text="Player 2"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+
+    <TextView
+        android:id="@+id/game1"
+        style="@style/Style"
+        android:layout_below="@id/button1"
+        android:layout_alignLeft="@id/button1"
+        android:text="0" />
+
+    <TextView
+        android:id="@+id/game2"
+        style="@style/Style"
+        android:layout_below="@id/button2"
+        android:layout_alignLeft="@id/button2"
+        android:text="0" />
+
+    <TextView
+        android:id="@+id/score1"
+        style="@style/Style"
+        android:layout_below="@id/game1"
+        android:layout_alignLeft="@id/button1"
+        android:text="0" />
+
+    <TextView
+        android:id="@+id/score2"
+        style="@style/Style"
+        android:layout_below="@id/game2"
+        android:layout_alignLeft="@id/button2"
+        android:text="0" />
+
+    <TextView
+        android:id="@+id/winner"
+        style="@style/Style"
+        android:layout_below="@id/score1"
+        android:layout_centerHorizontal="true"
+        android:text="" />
+
+</RelativeLayout>
